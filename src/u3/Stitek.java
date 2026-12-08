@@ -6,9 +6,9 @@ import java.util.Arrays;
 public class Stitek {
     public static void main(String[] args) {
         ArrayList<String> stavCukrovatek = new ArrayList<>(Arrays.asList(
-                "Pernicek"
+                "Pernicek","Kokoska", null, "Vosí hnízda","Rohlíčky", " "
         ));
-        System.out.println(stavCukrovatek);
+        System.out.println(stitek(stavCukrovatek));
     }
     public static String stitek (ArrayList<String> cukrovi){
         ArrayList<String> krabice = new ArrayList<>();
